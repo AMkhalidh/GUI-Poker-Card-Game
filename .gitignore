@@ -1,0 +1,17 @@
+# Qt / Qt Creator
+build-*
+*.pro.user*
+
+# Compiled / generated
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# macOS
+.DS_Store
+*.dSYM
+
+# IDE
+.vscode/
